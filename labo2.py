@@ -1,2 +1,2 @@
 def salutation(name: str):
-    return "Bonjour " + name
+    return f"Bonjour {name}."
